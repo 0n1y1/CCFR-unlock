@@ -298,7 +298,7 @@
 
         "DEBUG_give_full_idle_reward": "false",
 
-        "DEBUG_set_gold_value_to": "9999999", //Set to -1 to disable, or set any desired number to enable
+        "DEBUG_set_gold_value_to": "100000000", //Set to -1 to disable, or set any desired number to enable
         "DEBUG_set_shells_value_to": "999999", //Set to -1 to disable, or set any desired number to enable
         "DEBUG_set_mileage_value_to": "-1", //Set to -1 to disable, or set any desired number to enable
 
