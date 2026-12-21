@@ -1,0 +1,16 @@
+﻿# Local and personal data
+**/steam_settings/
+*.log
+*.dmp
+*.bak
+*.original
+
+# Backups and bundled installers
+MOD_BACKUP_ORIGINAL_*/
+_Redist/
+
+# OS and editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
